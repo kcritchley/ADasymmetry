@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+nibabel
+statsmodels
+python-dateutil
+pyreadr
+pydicom
+scikit-image
+ipykernel
